@@ -6,7 +6,7 @@ At work I develop application software (SWCs and RTE integration) in C for vehic
 
 ---
 
-### 🔧 Featured projects
+### 🔧 Projects
 
 | Project | What it does | Stack |
 |---|---|---|
